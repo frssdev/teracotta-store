@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Ikon Terracotta Store</title>
+  <rect width="64" height="64" rx="8" fill="#c96f4a"/>
+  <path d="M16 14h32v9H37v27h-10V23H16z" fill="#fff"/>
+  <rect x="7" y="7" width="8" height="8" fill="#ffd6e4"/>
+  <rect x="49" y="49" width="8" height="8" fill="#f48fb1"/>
+</svg>
